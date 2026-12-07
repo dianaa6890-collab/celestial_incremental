@@ -10,7 +10,7 @@
         //Ranks and Tiers and stuff
         rank: new Decimal(0),
         rankReq: new Decimal(10), //Points
-        rankEffect: new Decimal(1),
+        rankEffect: new Decimal(1e308),
         ranksToGet: new Decimal(0),
         tier: new Decimal(0),
         tierReq: new Decimal(3), //Ranks
